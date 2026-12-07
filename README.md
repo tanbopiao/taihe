@@ -66,3 +66,16 @@ ok, detail = m.verify(out)     # 保合无失复核
 
 - **保存价值**：太和是「多源合并不变量」的最小可验证样本——冲突不静默、调和须显式、逐键可溯源、合而无失，四条法度全部可断言；这是配置合流、多源数据对账、联邦记录归并类系统的原型不变量。
 - **利用方案**：与同谱仓互补——guinie（圭臬·质量门禁）可把「保合无失」作门禁断言接入；共享大脑台账合并（只增不覆盖＋冲突候裁）与此义同构，可复用其冲突现形口径；kunyuan（坤元·厚德载物）可作其存储下游。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
